@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color: #546954;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    position: fixed;
+    direction: rtl;
+    padding: 10px 40px;
+}
+.logo a{
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.6rem;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+    
+}
+.logo a:hover{
+    color: antiquewhite;
+}
+.navigation a{
+    text-decoration: none;
+    color: #fff;
+    padding: 15px;
+    font-size: 1.1em;
+    font-weight: 500;
+    font-family: 'Rubik', sans-serif;
+    transition: 0.3s;
+}
+.navigation a:hover{
+    color: beige;
+}
+.main{
+    background-color: antiquewhite;
+    min-height: 100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+.main-section h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:#546954;
+    margin-bottom: 40px;
+    transition: 0.3s;
+}
+.main-section h1:hover{
+    color: #475847;
+}
+.main-section p {
+  font-size: 11px;
+  color: #444;
+  margin-bottom: 40px; /* مسافة بين النص والبطاقة */
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  padding: 1px 35px;
+}
+.card {
+  width: 320px;
+  height: auto;
+  background:#fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow:hidden;
+  text-align: center;
+  transition: 0.3s ease;
+  margin-bottom: 40px;
+}
+.card-container{
+  display: flex;
+  flex-wrap: wrap; /* يخليها تنزل سطر جديد لو ضاقت الشاشة */
+  justify-content: center; /* يوسّط البطاقات أفقياً */
+  align-items: flex-start;
+  gap: 40px; /* المسافة بين البطاقات */
+  padding: 20px;
+}
+
+.card-content img{
+    width: 100px;
+    height: auto;
+    border-radius: 15px;
+    object-fit: contain;
+    padding: 10px;
+}
+.card:hover{
+    transform: scale(1.1) ;
+    
+}
+.card-content h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+.card-content h4{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    font-weight: 300;
+    color: #475847;
+    margin: 0px;
+}
+.card-content p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-size: 0.5em;
+    font-weight: 300;
+    color: gray;
+    padding: 10px 10px;
+}
+.card-content button{
+    border: 0px black solid;
+    border-radius: 4px;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 10px;
+    background-color: #475847;
+    font-size: 0.8em;
+    color: #fff;
+    transition: 0.3s ease;
+}
+.card-content button:hover{
+    background-color:#546954 ;
+    transform: scale(1.1);
+}
+footer {
+  background-color: #546954;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  font-family: 'Rubik', sans-serif;
+}
+
+footer .footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 0.9em;
+  transition: 0.3s;
+}
+
+footer .footer-links a:hover {
+  color: antiquewhite;
+}
+
+footer .social-icons img {
+  width: 25px;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+footer .social-icons img:hover {
+  transform: scale(1.2);
+}
+footer .email-link {
+  color: #f5f5dc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+footer .email-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+
+
+
+
+/* الشاشات المتوسطة (تابلت) */
+@media (max-width: 992px) {
+  .cards-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .card {
+    width: 260px;
+  }
+
+  .main-section h1 {
+    font-size: 1.5em;
+  }
+}
+
+/* الشاشات الصغيرة (موبايل) */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+
+  .navigation a {
+    display: block;
+    padding: 10px 0;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .main-section h1 {
+    font-size: 1.2em;
+  }
+
+  .main-section p {
+    font-size: 0.8em;
+    padding: 0 20px;
+  }
+
+  footer {
+    font-size: 0.8em;
+    padding: 20px 5px;
+  }
+
+  footer .footer-links a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+@media (max-width: 768px) {
+  /* الهيدر */
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .logo a {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+
+  .navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .navigation a {
+    font-size: 1rem;
+    padding: 5px;
+  }
+
+  /* القسم الرئيسي */
+  .main-section h1 {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .main-section p {
+    font-size: 0.8rem;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  /* البطاقات */
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .card {
+    width: 85%;
+    margin: auto;
+  }
+
+  .card-content h2 {
+    font-size: 1rem;
+  }
+
+  .card-content p {
+    font-size: 0.6rem;
+    line-height: 1.4;
+  }
+
+  /* الفوتر */
+  footer {
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 15px;
+  }
+}
+
+
